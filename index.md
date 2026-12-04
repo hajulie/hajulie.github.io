@@ -2,10 +2,6 @@
 layout: homepage
 ---
 
-<span style="color: red; font-weight: bold; font-size:30px">
-Did we chat at Social Foundations of Cryptography Autumn School? Please go [here.](./cryptocollabs)
-</span>
-
 ## about
 
 I am a Ph.D. candidate at Boston University's Faculty of Computing and Data Science, advised by [Mayank Varia](https://www.mvaria.com/). 

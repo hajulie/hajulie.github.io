@@ -94,17 +94,26 @@ header {
     padding-top: 25px;
 }
 
-#about {
+/* #about {
     flex: 1 1 auto;
     min-width: 100%;
+    max-width: 1100px;
     min-height: 100%;
     position: relative;
     display: flex;
     flex-direction: row; 
+} */
+
+#about {
+    max-width: 1100px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
 }
 
 #about-content {
-    width: 66%;
+    width: 60%;
 }
 
 /* * * * * * * * */
