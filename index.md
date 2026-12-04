@@ -19,6 +19,9 @@ I did my undergraduate in computer science at Boston University.
 - Private Eyes: Zero-Leakage Iris Searchable Encryption (CODASPY 2025) [eprint link](https://eprint.iacr.org/2023/736)
 - TurboIKOS: Improved Non-interactive Zero Knowledge and Post-Quantum Signatures (ACNS 2022) [eprint link](https://eprint.iacr.org/2021/478)
 
+## future work 
+Are you a cryptographer who has collaborated with a social good organization? Please go [here](\cryptocollabs)!
+
 ## friends 
 Check out what my friends are doing! 
 - [Ryan Little](https://ryanlittle.net/)
