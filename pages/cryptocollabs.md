@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: research_pages
 permalink: /cryptocollabs
 title: Building a Guidebook for Collaborations between Cryptographers and Social Good Organizations
 ---
@@ -20,11 +20,15 @@ Moreover, Kaptchuk et al.’s work primarily highlights the cryptographers’ vi
 
 As Rogaway has argued, cryptographers should consider how their work can serve the public good rather than solely pursue capitalist or self-referential goals. If we aim to foster more effective and equitable collaborations, it is vital to build on the lessons of past efforts. Otherwise, new partnerships risk repeating avoidable challenges already encountered by those who came before.
 
+<div class="recruitment-call" markdown="1">
+
 # Call for Recruitment 
-Do you want to help future cryptographers who engage in these types of collaborations by sharing your wisdom and experience? 
+**Do you want to help future cryptographers who engage in these types of collaborations by sharing your wisdom and experience?**
 Please fill out [this Qualtrics form](https://bostonu.qualtrics.com/jfe/form/SV_9pEI99h4nAhROd0)! 
 
 While we're not ready to do interviews yet, we will reach out to you when the time comes. 
 
+</div>
+
 # Questions, Concerns, Feedback 
-If you have any thoughts, I'd be happy to chat! Feel free to email me (lastnamefirstname@bu.edu); I'd love to hear what you think and have a longer conversation about it. 
+If you have any thoughts, I'd be happy to chat! Feel free to email me (lastnamefirstname@bu.edu); I'd love to hear what you think and have a longer conversation about it.
