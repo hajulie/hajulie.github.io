@@ -20,7 +20,8 @@ cv_link: cv_latex/main.pdf
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: assets/img/me3.png
+avatar: assets/img/HaJulie_Headshot.jpg
+avatar_wide: assets/img/HaJulie_Headshot_Wide.jpg
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."

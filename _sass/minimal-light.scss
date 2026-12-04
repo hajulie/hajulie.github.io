@@ -217,8 +217,8 @@ papertitle {
       .image.avatar img {
         border-radius: 50px;
         height: auto; 
-        width: auto;
-        padding: 20px;
+        width: 160px;
+        padding: 10Can px;
         // border: 1px solid #ddd;
         // padding: 3px;
         // box-shadow: 0 -1px 5px 1px rgba(200, 200, 200, 0.3);
@@ -436,6 +436,7 @@ section {
   float:right;
   padding-top:4.0em;
   padding-bottom:50px;
+  font-size: 15px;
 }
 
 small {
@@ -500,7 +501,8 @@ footer {
 
    .image.avatar img {
         border-radius: 50px;
-        width: 117px;
+        width: 250px;
+        height: auto;
         padding:20px;
       }
   #head1o2 {
@@ -556,7 +558,7 @@ footer {
 
   .image.avatar img {
       border-radius: 50px;
-      width: 117px;
+      width: 220px;
       padding:20px;
   }
   #head1o2 {
@@ -594,4 +596,10 @@ footer {
   margin-left: 0px;
   display:none;
   font-family: monospace;
+}
+
+@media screen and (width > 960px) {
+  .image.avatar img {
+    transform: translateX(5px);
+  }
 }

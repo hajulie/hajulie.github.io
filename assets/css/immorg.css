@@ -103,8 +103,16 @@ header {
     flex-direction: row; 
 }
 
+#about-oh {
+    max-width: 1100px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
 #about-content {
-    width: 66%;
+    width: 60%;
 }
 
 /* * * * * * * * */
